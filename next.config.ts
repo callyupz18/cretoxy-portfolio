@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  output: "export",
+  output: "standalone",
   // cacheComponents and partialPrefetching are not supported with
   // output: "export", so they are disabled here.
   turbopack: {
